@@ -29,6 +29,20 @@
         "nota": "El máximo diario es en mg/kg, sin exceder los 3 g al día. No más de 4 dosis en 24 horas.",
         "fuente": "Ficha técnica de Paracetamol B. Braun 10 mg/ml solución para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/75594/FT_75594.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Dolor leve o moderado y fiebre, a partir de 15 años y más de 50 kg",
+        "tipo": "fija",
+        "dosisMin": 500,
+        "dosisMax": 1000,
+        "intervaloH": 6,
+        "maxDiario": 4000,
+        "pesoMinKg": 50,
+        "pesoMaxKg": null,
+        "nota": "Cada 6-8 horas. Insuficiencia hepática o síndrome de Gilbert: máximo 2 g al día y al menos 8 horas entre tomas. Insuficiencia renal: 500 mg por toma. Alcoholismo crónico: no más de 2 g al día. En mayores, reducir la dosis un 25 %.",
+        "fuente": "Ficha técnica de Paracetamol Cinfa 1 g comprimidos, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/70310/FT_70310.pdf"
       }
     ]
   },
@@ -48,6 +62,20 @@
         "nota": "La dosis única habitual es de 400 a 1.000 mg, con un máximo diario de 4.000 mg. Cuando sea necesario puede aumentarse hasta 2.480 mg por dosis y 5.000 mg al día. Precaución con dosis únicas parenterales superiores a 1 g por el riesgo de hipotensión.",
         "fuente": "Ficha técnica de Nolotil 0,4 g/ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/42304/FT_42304.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Dolor agudo moderado o intenso y fiebre alta, a partir de 15 años y más de 53 kg",
+        "tipo": "fija",
+        "dosisMin": 575,
+        "dosisMax": 575,
+        "intervaloH": 4,
+        "maxDiario": 3450,
+        "pesoMinKg": 53,
+        "pesoMaxKg": null,
+        "nota": "Hasta 6 veces al día, cada 4-6 horas. Reducir la dosis en mayores, pacientes debilitados o con el aclaramiento de creatinina disminuido. Uso a corto plazo.",
+        "fuente": "Ficha técnica de Nolotil 575 mg cápsulas duras, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/47633/FT_47633.pdf"
       }
     ]
   },
@@ -67,6 +95,20 @@
         "nota": "Cada 8-12 horas; si fuera necesario puede repetirse pasadas 6 horas. No más de 2 días de tratamiento.",
         "fuente": "Ficha técnica de Enantyum 50 mg/2 ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/64887/FT_64887.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Dolor leve o moderado, adultos",
+        "tipo": "fija",
+        "dosisMin": 12.5,
+        "dosisMax": 25,
+        "intervaloH": null,
+        "maxDiario": 75,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "12,5 mg cada 4-6 horas o 25 mg cada 8 horas. Mayores, insuficiencia hepática leve o moderada o renal leve: empezar con 50 mg al día. No usar en insuficiencia renal moderada o grave. Tratamiento corto; en dolor agudo, 30 minutos antes de comer.",
+        "fuente": "Ficha técnica de Enantyum 25 mg comprimidos recubiertos con película, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/60928/FT_60928.pdf"
       }
     ]
   },
@@ -86,6 +128,20 @@
         "nota": "En insuficiencia hepática puede ser suficiente una dosis diaria de 10-20 mg.",
         "fuente": "Ficha técnica de Omeprazol Normon 40 mg polvo para solución para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/67270/FT_67270.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Úlcera, reflujo y prevención de úlceras por AINE, adultos",
+        "tipo": "fija",
+        "dosisMin": 10,
+        "dosisMax": 40,
+        "intervaloH": 24,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Lo habitual es 20 mg una vez al día; 40 mg si responde mal o la esofagitis es grave, y 10 mg de mantenimiento. En el síndrome de Zollinger-Ellison la dosis es individual (20-120 mg al día). Insuficiencia hepática: 10-20 mg al día pueden bastar. Por la mañana.",
+        "fuente": "Ficha técnica de Omeprazol Normon 20 mg cápsulas duras gastrorresistentes, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/63710/FT_63710.pdf"
       }
     ]
   },
@@ -152,6 +208,20 @@
         "nota": "La dosis puede ajustarse en función de la respuesta. El máximo diario recomendado en adultos es de 1.500 mg.",
         "fuente": "Ficha técnica de Seguril 20 mg/2 ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/39968/FT_39968.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Edemas e hipertensión, dosis inicial en adultos",
+        "tipo": "fija",
+        "dosisMin": 20,
+        "dosisMax": 80,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Inicio: de medio a dos comprimidos (20-80 mg) al día. Mantenimiento: de 20 a 40 mg al día. La dosis máxima depende de la respuesta diurética. Con el estómago vacío.",
+        "fuente": "Ficha técnica de Seguril 40 mg comprimidos, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/39969/FT_39969.pdf"
       }
     ]
   },
@@ -172,6 +242,21 @@
         "nota": "Hasta tres veces al día. El máximo diario es 30 mg o 0,5 mg/kg. Bolo lento de al menos 3 minutos.",
         "fuente": "Ficha técnica de Primperan 10 mg/2 ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/40256/FT_40256.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Náuseas y vómitos, adultos",
+        "tipo": "fija",
+        "dosisMin": 10,
+        "dosisMax": 10,
+        "intervaloH": 6,
+        "maxDiario": 30,
+        "maxDiarioPorKg": 0.5,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Hasta tres veces al día, con al menos 6 horas entre tomas. El máximo diario es 30 mg o 0,5 mg/kg. Máximo 5 días. Si hay que reducir la dosis (insuficiencia renal o hepática grave), los comprimidos no sirven.",
+        "fuente": "Ficha técnica de Primperan 10 mg comprimidos, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/41446/FT_41446.pdf"
       }
     ]
   },
@@ -205,6 +290,34 @@
         "nota": "No administrar una dosis única mayor de 16 mg por el riesgo de prolongación del intervalo QT. La dosis de 16 mg va diluida y en perfusión de al menos 15 minutos.",
         "fuente": "Ficha técnica de Ondansetrón Normon 4 mg/2 ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/69380/FT_69380.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Náuseas y vómitos por quimioterapia o radioterapia, adultos",
+        "tipo": "fija",
+        "dosisMin": 8,
+        "dosisMax": 24,
+        "intervaloH": 12,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "8 mg 1-2 horas antes y luego 8 mg cada 12 horas, hasta 5 días. Con quimioterapia muy emetógena, una dosis única de 24 mg con 12 mg de dexametasona. Insuficiencia hepática moderada o grave: no más de 8 mg al día.",
+        "fuente": "Ficha técnica de Zofran 8 mg comprimidos recubiertos con película, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59070/FT_59070.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Prevención de náuseas y vómitos postoperatorios, adultos",
+        "tipo": "fija",
+        "dosisMin": 16,
+        "dosisMax": 16,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Una hora antes de la anestesia. Para tratarlos cuando ya han aparecido, usar la vía IV.",
+        "fuente": "Ficha técnica de Zofran 8 mg comprimidos recubiertos con película, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59070/FT_59070.pdf"
       }
     ]
   },
@@ -224,6 +337,20 @@
         "nota": "Dosis expresada en amoxicilina: 1.000 mg/200 mg cada 8 horas.",
         "fuente": "Ficha técnica de Amoxicilina/Ácido clavulánico Normon 1.000 mg/200 mg polvo para solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/66425/FT_66425.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Tratamiento de infecciones, adultos y niños de 40 kg o más",
+        "tipo": "fija",
+        "dosisMin": 875,
+        "dosisMax": 875,
+        "intervaloH": 8,
+        "maxDiario": 2625,
+        "pesoMinKg": 40,
+        "pesoMaxKg": null,
+        "nota": "Dosis expresada en amoxicilina: 875 mg/125 mg dos veces al día (dosis estándar) o tres veces al día (dosis superior). Con las comidas. No usar con aclaramiento de creatinina < 30 ml/min.",
+        "fuente": "Ficha técnica de Augmentine 875 mg/125 mg comprimidos recubiertos con película, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59515/FT_59515.pdf"
       }
     ]
   },
@@ -257,6 +384,303 @@
         "nota": "Dosis única inicial.",
         "fuente": "Ficha técnica de Urbason 40 mg polvo y disolvente para solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 14/11/2026)",
         "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/34023/FT_34023.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Pauta general en adultos",
+        "tipo": "fija",
+        "dosisMin": 4,
+        "dosisMax": 80,
+        "intervaloH": 24,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Inicio: de 12 a 80 mg al día. Mantenimiento: de 4 a 8 mg al día, hasta 16 mg en periodos cortos. Toda la dosis por la mañana, con comida. Tras un tratamiento largo, no suspender de golpe.",
+        "fuente": "Ficha técnica de Urbason 16 mg comprimidos, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59123/FT_59123.pdf"
+      },
+      {
+        "via": "VO",
+        "indicacion": "Enfermedades autoinmunes, hematológicas y cutáneas, dosis inicial en adultos",
+        "tipo": "fija",
+        "dosisMin": 40,
+        "dosisMax": 160,
+        "intervaloH": 24,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Autoinmunes: de 40 a 160 mg al día; hematológicas y cutáneas: de 80 a 160 mg al día. Después se reduce poco a poco hasta la dosis de mantenimiento.",
+        "fuente": "Ficha técnica de Urbason 16 mg comprimidos, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59123/FT_59123.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Tramadol (Adolonta)",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Dolor moderado a intenso, adultos y mayores de 12 años",
+        "tipo": "fija",
+        "dosisMin": 50,
+        "dosisMax": 100,
+        "intervaloH": 4,
+        "maxDiario": 400,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Dosis inicial habitual de 100 mg. En la primera hora se pueden añadir 50 mg cada 10-20 minutos sin pasar de 250 mg en total; después, 50 o 100 mg cada 4-6 horas. Inyección IV lenta (2-3 minutos) o diluido en perfusión. En mayores de 75 años o con insuficiencia renal o hepática, alargar los intervalos.",
+        "fuente": "Ficha técnica de Adolonta 100 mg/2 ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59086/FT_59086.pdf"
+      },
+      {
+        "via": "SC",
+        "indicacion": "Dolor moderado a intenso, adultos y mayores de 12 años",
+        "tipo": "fija",
+        "dosisMin": 50,
+        "dosisMax": 100,
+        "intervaloH": 4,
+        "maxDiario": 400,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Dosis inicial habitual de 100 mg; después, 50 o 100 mg cada 4-6 horas. También se puede usar por vía IM con la misma pauta. En mayores de 75 años o con insuficiencia renal o hepática, alargar los intervalos.",
+        "fuente": "Ficha técnica de Adolonta 100 mg/2 ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/59086/FT_59086.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Morfina",
+    "rangos": [
+      {
+        "via": "SC",
+        "indicacion": "Dolor intenso, adultos",
+        "tipo": "fija",
+        "dosisMin": 5,
+        "dosisMax": 20,
+        "intervaloH": 4,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Generalmente 10 mg al inicio, según necesidades y respuesta. También IM con la misma pauta. Las personas mayores y los pacientes debilitados pueden necesitar dosis menores.",
+        "fuente": "Ficha técnica de Morfina B. Braun 10 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/42221/FT_42221.pdf"
+      },
+      {
+        "via": "IV",
+        "indicacion": "Dolor intenso, adultos",
+        "tipo": "fija",
+        "dosisMin": 2.5,
+        "dosisMax": 15,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Diluida en 4-5 ml de agua para inyección o suero fisiológico, lenta en 4-5 minutos. En el infarto agudo de miocardio, 2-15 mg, con aumentos de 1-3 mg hasta cada 5 minutos. La perfusión continua no se recoge aquí. Las personas mayores y los pacientes debilitados pueden necesitar dosis menores.",
+        "fuente": "Ficha técnica de Morfina B. Braun 10 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/42221/FT_42221.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Ceftriaxona",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Infecciones, adultos y mayores de 12 años de 50 kg o más",
+        "tipo": "fija",
+        "dosisMin": 1000,
+        "dosisMax": 4000,
+        "intervaloH": 24,
+        "maxDiario": 4000,
+        "pesoMinKg": 50,
+        "pesoMaxKg": null,
+        "nota": "1-2 g al día en neumonía adquirida en la comunidad, EPOC agudizada e infecciones intraabdominales o urinarias complicadas; 2 g en neumonía hospitalaria, piel y partes blandas, huesos y articulaciones; 2-4 g en neutropenia febril, endocarditis y meningitis. Con más de 2 g al día, valorar repartirlos cada 12 horas. Con aclaramiento de creatinina < 10 ml/min, no más de 2 g al día. Perfusión de al menos 30 minutos o IV lenta en 5 minutos. No mezclar con soluciones que lleven calcio.",
+        "fuente": "Ficha técnica de Ceftriaxona Normon 1.000 mg polvo y disolvente para solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/62635/FT_62635.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Cefazolina",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Tratamiento de infecciones, adultos",
+        "tipo": "fija",
+        "dosisMin": 500,
+        "dosisMax": 1500,
+        "intervaloH": 6,
+        "maxDiario": 6000,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Leves por grampositivos: 500 mg cada 8 h. Urinarias no complicadas: 1 g cada 12 h. Moderadas a graves por gramnegativos: 0,5-1 g cada 6-8 h. Graves (endocarditis, septicemia): 1-1,5 g cada 6 h; en raras ocasiones se han usado hasta 12 g al día. Ajustar en insuficiencia renal (aclaramiento < 55 ml/min).",
+        "fuente": "Ficha técnica de Cefazolina Normon 1 g polvo y disolvente para solución inyectable intravenosa, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/64849/FT_64849.pdf"
+      },
+      {
+        "via": "IV",
+        "indicacion": "Profilaxis quirúrgica, adultos",
+        "tipo": "fija",
+        "dosisMin": 1000,
+        "dosisMax": 2000,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "De media a una hora antes de la cirugía. En cirugías largas, 0,5-1 g durante la intervención, y 0,5-1 g cada 6-8 horas durante las 24 horas siguientes.",
+        "fuente": "Ficha técnica de Cefazolina Normon 1 g polvo y disolvente para solución inyectable intravenosa, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/64849/FT_64849.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Piperacilina/Tazobactam",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Infecciones, adultos y adolescentes",
+        "tipo": "fija",
+        "dosisMin": 4000,
+        "dosisMax": 4000,
+        "intervaloH": 6,
+        "maxDiario": 16000,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Dosis expresada en piperacilina: 4 g/0,5 g. Lo habitual es cada 8 horas; cada 6 horas en neumonía grave y neutropenia febril. Aclaramiento de 20-40 ml/min: como mucho cada 8 horas; < 20 ml/min: cada 12 horas. Perfusión IV en 30 minutos.",
+        "fuente": "Ficha técnica de Piperacilina/Tazobactam Kabi 4 g/0,5 g polvo para solución para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/71601/FT_71601.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Adrenalina",
+    "rangos": [
+      {
+        "via": "IM",
+        "indicacion": "Anafilaxia, reacciones alérgicas y crisis de asma, adultos",
+        "tipo": "fija",
+        "dosisMin": 0.3,
+        "dosisMax": 1,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Dosis habitual de 0,3-0,5 mg (0,3-0,5 ml de la ampolla de 1 mg/ml); en situaciones graves, hasta 1 mg. La vía IM es más rápida y eficaz que la subcutánea. Si hace falta, repetir a los 15-20 minutos y después cada 4 horas.",
+        "fuente": "Ficha técnica de Adrenalina B. Braun 1 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/68552/FT_68552.pdf"
+      },
+      {
+        "via": "IV",
+        "indicacion": "Parada cardiaca y reanimación, adultos",
+        "tipo": "fija",
+        "dosisMin": 1,
+        "dosisMax": 1,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Diluida a 1:10.000. Se puede repetir cada 3-5 minutos. Por vía IV, solo en el hospital y con monitorización.",
+        "fuente": "Ficha técnica de Adrenalina B. Braun 1 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/68552/FT_68552.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Naloxona",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Depresión respiratoria por opioides, adultos",
+        "tipo": "fija",
+        "dosisMin": 0.1,
+        "dosisMax": 0.2,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Si hace falta, 0,1 mg más cada 2 minutos hasta conseguir una respiración y un nivel de conciencia adecuados. Puede necesitarse otra dosis en 1-2 horas. Algunos opioides duran más que la naloxona: vigilar al paciente.",
+        "fuente": "Ficha técnica de Naloxona B. Braun 0,4 mg/ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/69533/FT_69533.pdf"
+      },
+      {
+        "via": "IV",
+        "indicacion": "Sospecha de sobredosis o intoxicación por opioides, adultos",
+        "tipo": "fija",
+        "dosisMin": 0.4,
+        "dosisMax": 2,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Si no mejora, repetir cada 2-3 minutos. Si 10 mg no producen mejoría, pensar en otra causa. Precaución en mayores con enfermedad cardiovascular.",
+        "fuente": "Ficha técnica de Naloxona B. Braun 0,4 mg/ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/69533/FT_69533.pdf"
+      },
+      {
+        "via": "IM",
+        "indicacion": "Sospecha de sobredosis o intoxicación por opioides, adultos, sin vía IV",
+        "tipo": "fija",
+        "dosisMin": 0.4,
+        "dosisMax": 2,
+        "intervaloH": null,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Solo si no es posible la vía IV: el efecto tarda más en aparecer, pero dura más.",
+        "fuente": "Ficha técnica de Naloxona B. Braun 0,4 mg/ml solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/69533/FT_69533.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Dexclorfeniramina (Polaramine)",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Reacciones alérgicas cuando no se puede usar la vía oral, adultos",
+        "tipo": "fija",
+        "dosisMin": 5,
+        "dosisMax": 5,
+        "intervaloH": null,
+        "maxDiario": 20,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "1 ampolla (5 mg). Máximo 20 mg (4 ampollas) al día. En una reacción a una transfusión, no ponerla en la transfusión, sino por separado.",
+        "fuente": "Ficha técnica de Polaramine 5 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/40135/FT_40135.pdf"
+      },
+      {
+        "via": "IM",
+        "indicacion": "Reacciones alérgicas cuando no se puede usar la vía oral, adultos",
+        "tipo": "fija",
+        "dosisMin": 5,
+        "dosisMax": 5,
+        "intervaloH": null,
+        "maxDiario": 20,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "1 ampolla (5 mg), IM profunda. Máximo 20 mg (4 ampollas) al día.",
+        "fuente": "Ficha técnica de Polaramine 5 mg/ml solución inyectable, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/40135/FT_40135.pdf"
+      }
+    ]
+  },
+  {
+    "nombre": "Hidrocortisona",
+    "rangos": [
+      {
+        "via": "IV",
+        "indicacion": "Situaciones que requieren un efecto corticoide rápido e intenso, adultos",
+        "tipo": "fija",
+        "dosisMin": 100,
+        "dosisMax": 500,
+        "intervaloH": 2,
+        "maxDiario": null,
+        "pesoMinKg": null,
+        "pesoMaxKg": null,
+        "nota": "Inyección IV en 1-10 minutos. Se puede repetir cada 2, 4 o 6 horas según la respuesta. Las dosis altas, en general no más de 48-72 horas, por el riesgo de hipernatremia.",
+        "fuente": "Ficha técnica de Hidrocortisona Normon 100 mg polvo y disolvente para solución inyectable y para perfusión, sección 4.2 (AEMPS, CIMA; consultada el 02/12/2026)",
+        "fuenteUrl": "https://cima.aemps.es/cima/pdfs/ft/90505/FT_90505.pdf"
       }
     ]
   }

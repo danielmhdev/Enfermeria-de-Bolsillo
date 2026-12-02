@@ -1,6 +1,6 @@
 # Enfermería de Bolsillo
 
-App móvil de apoyo para el personal de enfermería de planta: calculadora de dosis y perfusiones, fármacos con comprobación de dosis, escalas de valoración (Glasgow, Braden y NEWS2), guía de curas y tareas del turno con alertas. Funciona sin conexión.
+App móvil de apoyo para el personal de enfermería de planta: calculadora de dosis y perfusiones, fármacos con comprobación de dosis, escalas de valoración (Glasgow, Braden, NEWS2, Barthel, Morse, Norton y dolor), guía de curas y tareas del turno con alertas. Funciona sin conexión.
 
 Proyecto intermodular del ciclo de Desarrollo de Aplicaciones Multiplataforma.
 

@@ -560,5 +560,639 @@
         }
       ]
     }
+  },
+  {
+    "codigo": "barthel",
+    "nombre": "Índice de Barthel",
+    "definicion": {
+      "fuente": "Mahoney FI, Barthel DW. Md Med J. 1965;14:61-65 (versión y tramos del Servicio Andaluz de Salud)",
+      "avisoSiItemPuntua": null,
+      "selector": null,
+      "items": [
+        {
+          "id": "comer",
+          "texto": "Comer",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Necesita ayuda",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "lavarse",
+          "texto": "Lavarse (bañarse)",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "vestirse",
+          "texto": "Vestirse",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Necesita ayuda",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "arreglarse",
+          "texto": "Arreglarse",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "deposicion",
+          "texto": "Deposición",
+          "opciones": [
+            {
+              "texto": "Continente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Accidente ocasional",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Incontinente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "miccion",
+          "texto": "Micción",
+          "opciones": [
+            {
+              "texto": "Continente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Accidente ocasional",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Incontinente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "retrete",
+          "texto": "Ir al retrete",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Necesita ayuda",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "traslado",
+          "texto": "Trasladarse sillón / cama",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 15,
+              "variante": null
+            },
+            {
+              "texto": "Mínima ayuda",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Gran ayuda",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "deambulacion",
+          "texto": "Deambulación",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 15,
+              "variante": null
+            },
+            {
+              "texto": "Necesita ayuda",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Independiente en silla de ruedas",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "escaleras",
+          "texto": "Subir y bajar escaleras",
+          "opciones": [
+            {
+              "texto": "Independiente",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Necesita ayuda",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "Dependiente",
+              "puntos": 0,
+              "variante": null
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "min": 0,
+          "max": 20,
+          "texto": "Dependencia total"
+        },
+        {
+          "min": 21,
+          "max": 60,
+          "texto": "Dependencia severa"
+        },
+        {
+          "min": 61,
+          "max": 90,
+          "texto": "Dependencia moderada"
+        },
+        {
+          "min": 91,
+          "max": 99,
+          "texto": "Dependencia escasa"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "texto": "Independencia"
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "morse",
+    "nombre": "Escala de caídas de Morse",
+    "definicion": {
+      "fuente": "Morse JM, Morse RM, Tylko SJ. Can J Aging. 1989;8(4):366-377. Tramos de los hospitales españoles según Dorta Guanche Y et al. Rev Esp Geriatr Gerontol. 2018;53 (doi:10.1016/j.regg.2018.04.163)",
+      "avisoSiItemPuntua": null,
+      "selector": null,
+      "items": [
+        {
+          "id": "caidas",
+          "texto": "Antecedentes de caídas",
+          "opciones": [
+            {
+              "texto": "No",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Sí",
+              "puntos": 25,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "diagnostico",
+          "texto": "Diagnóstico secundario",
+          "opciones": [
+            {
+              "texto": "No",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Sí",
+              "puntos": 15,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "ayuda",
+          "texto": "Ayuda para deambular",
+          "opciones": [
+            {
+              "texto": "Ninguna, reposo en cama o ayuda de enfermería",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Muletas, bastón o andador",
+              "puntos": 15,
+              "variante": null
+            },
+            {
+              "texto": "Se apoya en los muebles",
+              "puntos": 30,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "via",
+          "texto": "Vía venosa o heparinizada",
+          "opciones": [
+            {
+              "texto": "No",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Sí",
+              "puntos": 20,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "marcha",
+          "texto": "Marcha",
+          "opciones": [
+            {
+              "texto": "Normal, reposo en cama o inmóvil",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Débil",
+              "puntos": 10,
+              "variante": null
+            },
+            {
+              "texto": "Alterada",
+              "puntos": 20,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "mental",
+          "texto": "Estado mental",
+          "opciones": [
+            {
+              "texto": "Consciente de sus capacidades",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "Olvida sus limitaciones",
+              "puntos": 15,
+              "variante": null
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "min": 0,
+          "max": 24,
+          "texto": "Sin riesgo de caídas"
+        },
+        {
+          "min": 25,
+          "max": 50,
+          "texto": "Riesgo bajo de caídas"
+        },
+        {
+          "min": 51,
+          "max": 125,
+          "texto": "Riesgo alto de caídas"
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "norton",
+    "nombre": "Escala de Norton modificada",
+    "definicion": {
+      "fuente": "Norton modificada por el INSALUD. García Sánchez FJ et al. Nure Investigación. 2008;(36)",
+      "avisoSiItemPuntua": null,
+      "selector": null,
+      "items": [
+        {
+          "id": "fisico",
+          "texto": "Estado físico general",
+          "opciones": [
+            {
+              "texto": "Bueno",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "Mediano",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "Regular",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "Muy malo",
+              "puntos": 1,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "mental",
+          "texto": "Estado mental",
+          "opciones": [
+            {
+              "texto": "Alerta",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "Apático",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "Confuso",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "Estuporoso o comatoso",
+              "puntos": 1,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "actividad",
+          "texto": "Actividad",
+          "opciones": [
+            {
+              "texto": "Ambulante",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "Camina con ayuda",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "Sentado",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "Encamado",
+              "puntos": 1,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "movilidad",
+          "texto": "Movilidad",
+          "opciones": [
+            {
+              "texto": "Total",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "Disminuida",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "Muy limitada",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "Inmóvil",
+              "puntos": 1,
+              "variante": null
+            }
+          ]
+        },
+        {
+          "id": "incontinencia",
+          "texto": "Incontinencia",
+          "opciones": [
+            {
+              "texto": "Ninguna",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "Ocasional",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "Urinaria o fecal",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "Urinaria y fecal",
+              "puntos": 1,
+              "variante": null
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "min": 5,
+          "max": 11,
+          "texto": "Riesgo alto de úlceras por presión"
+        },
+        {
+          "min": 12,
+          "max": 14,
+          "texto": "Riesgo medio de úlceras por presión"
+        },
+        {
+          "min": 15,
+          "max": 20,
+          "texto": "Riesgo bajo o sin riesgo"
+        }
+      ]
+    }
+  },
+  {
+    "codigo": "evn",
+    "nombre": "Escala numérica del dolor (EVN)",
+    "definicion": {
+      "fuente": "Escala de 0 a 10: Hawker GA et al. Arthritis Care Res. 2011;63(S11) (doi:10.1002/acr.20543). Tramos: Krebs EE et al. J Gen Intern Med. 2007;22(10)",
+      "avisoSiItemPuntua": null,
+      "selector": null,
+      "items": [
+        {
+          "id": "intensidad",
+          "texto": "Intensidad del dolor (0 = sin dolor, 10 = el peor dolor imaginable)",
+          "opciones": [
+            {
+              "texto": "0",
+              "puntos": 0,
+              "variante": null
+            },
+            {
+              "texto": "1",
+              "puntos": 1,
+              "variante": null
+            },
+            {
+              "texto": "2",
+              "puntos": 2,
+              "variante": null
+            },
+            {
+              "texto": "3",
+              "puntos": 3,
+              "variante": null
+            },
+            {
+              "texto": "4",
+              "puntos": 4,
+              "variante": null
+            },
+            {
+              "texto": "5",
+              "puntos": 5,
+              "variante": null
+            },
+            {
+              "texto": "6",
+              "puntos": 6,
+              "variante": null
+            },
+            {
+              "texto": "7",
+              "puntos": 7,
+              "variante": null
+            },
+            {
+              "texto": "8",
+              "puntos": 8,
+              "variante": null
+            },
+            {
+              "texto": "9",
+              "puntos": 9,
+              "variante": null
+            },
+            {
+              "texto": "10",
+              "puntos": 10,
+              "variante": null
+            }
+          ]
+        }
+      ],
+      "interpretacion": [
+        {
+          "min": 0,
+          "max": 0,
+          "texto": "Sin dolor"
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "texto": "Dolor leve"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "texto": "Dolor moderado"
+        },
+        {
+          "min": 7,
+          "max": 10,
+          "texto": "Dolor intenso"
+        }
+      ]
+    }
   }
 ]

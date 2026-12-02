@@ -63,6 +63,34 @@ describe("Escala", () => {
   });
 });
 
+// Escalas de la ampliación de contenido: un caso por escala con su tramo.
+describe("Escalas nuevas", () => {
+  test("Barthel todo independiente suma 100 e indica independencia", () => {
+    const barthel = escala("barthel");
+    const total = barthel.total(responder(barthel, [10, 5, 10, 5, 10, 10, 10, 15, 15, 10]));
+    expect(total).toBe(100);
+    expect(barthel.interpretar(total!)).toBe("Independencia");
+  });
+
+  test("Morse: 50 puntos es riesgo bajo y 55 es riesgo alto", () => {
+    const morse = escala("morse");
+    expect(morse.interpretar(morse.total(responder(morse, [25, 0, 0, 0, 10, 15]))!)).toBe("Riesgo bajo de caídas");
+    expect(morse.interpretar(morse.total(responder(morse, [25, 15, 15, 0, 0, 0]))!)).toBe("Riesgo alto de caídas");
+  });
+
+  test("Norton con el mínimo en todo suma 5 y es riesgo alto", () => {
+    const norton = escala("norton");
+    const total = norton.total(responder(norton, [1, 1, 1, 1, 1]));
+    expect(total).toBe(5);
+    expect(norton.interpretar(total!)).toBe("Riesgo alto de úlceras por presión");
+  });
+
+  test("en la escala del dolor un 4 es dolor moderado", () => {
+    const evn = escala("evn");
+    expect(evn.interpretar(evn.total(responder(evn, [4]))!)).toBe("Dolor moderado");
+  });
+});
+
 describe("rangoPuntos", () => {
   test("Glasgow va de 3 a 15", () => {
     expect(escala("glasgow").rangoPuntos()).toEqual({ min: 3, max: 15 });
