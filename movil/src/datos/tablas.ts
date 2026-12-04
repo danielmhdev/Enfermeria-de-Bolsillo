@@ -35,6 +35,7 @@ CREATE TABLE IF NOT EXISTS tarea (
   notificacion_id TEXT,
   creada_en TEXT NOT NULL
 );
+
 CREATE TABLE IF NOT EXISTS escala (
   codigo TEXT PRIMARY KEY NOT NULL,
   nombre TEXT NOT NULL,

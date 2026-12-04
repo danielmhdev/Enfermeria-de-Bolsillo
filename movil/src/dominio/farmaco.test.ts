@@ -117,9 +117,8 @@ describe("límite de peso compartido", () => {
       1, "IV", "Prueba", "fija", 1, 1, null, null, min, max, null, "Fuente", "https://ejemplo.es"
     );
   }
-  const abajo = conPeso(33, 50);
-  const arriba = conPeso(50, null);
-  new Farmaco(1, "Prueba", [arriba, abajo]);
+  // Farmaco es quien marca que los 50 kg son del rango de abajo.
+  const [arriba, abajo] = new Farmaco(1, "Prueba", [conPeso(50, null), conPeso(33, 50)]).rangos;
 
   test("con 50 kg vale el rango de abajo y no el de arriba", () => {
     expect(abajo.correspondeAPeso(50)).toBe(true);

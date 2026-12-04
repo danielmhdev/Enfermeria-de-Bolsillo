@@ -1,7 +1,7 @@
 import { CalculadoraClinica } from "./calculadora-clinica";
 import { formatear } from "./numeros";
 
-export type Via ="IV" | "VO" | "SC" | "IM";
+export type Via = "IV" | "VO" | "SC" | "IM";
 export type TipoDosis = "fija" | "por_kg";
 
 // Rango de dosis de un fármaco para una vía y una indicación.

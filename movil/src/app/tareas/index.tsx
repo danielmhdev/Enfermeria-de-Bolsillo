@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
   Alert,
   AppState,
@@ -82,7 +82,7 @@ function Acciones({ progreso, children }: { progreso: SharedValue<number>; child
 
 export default function PantallaTareas() {
   const db = useSQLiteContext();
-  const repositorio = new TareaRepositorio(db);
+  const repositorio = useMemo(() => new TareaRepositorio(db), [db]);
 
   const [tareas, setTareas] = useState<Tarea[]>([]);
   const [texto, setTexto] = useState("");
@@ -97,7 +97,6 @@ export default function PantallaTareas() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const repositorio = new TareaRepositorio(db);
     async function cargar() {
       await limpiarTurnoCaducado(db);
       setTareas(await repositorio.todas());
@@ -110,7 +109,7 @@ export default function PantallaTareas() {
       }
     });
     return () => suscripcion.remove();
-  }, [db]);
+  }, [db, repositorio]);
 
   async function recargar() {
     setTareas(await repositorio.todas());
