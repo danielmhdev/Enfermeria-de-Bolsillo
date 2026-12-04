@@ -1,4 +1,4 @@
-// Paleta «Menta amable» (R10F02T01).
+// Paleta "Menta amable" (R10F02T01).
 // Cada texto va sobre su fondo con contraste de al menos 4,5:1.
 export const colores = {
   // Fondos

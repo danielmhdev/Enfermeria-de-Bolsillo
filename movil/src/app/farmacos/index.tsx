@@ -22,7 +22,7 @@ const NOMBRES_VIA: Record<Via, string> = {
   IM: "intramuscular",
 };
 
-// «Intravenosa · 2 rangos según peso»: vías sin repetir, número de rangos
+// "Intravenosa · 2 rangos según peso": vías sin repetir, número de rangos
 // y si alguno depende del peso.
 function resumen(farmaco: Farmaco): string {
   const vias = [...new Set(farmaco.rangos.map((rango) => rango.via))]

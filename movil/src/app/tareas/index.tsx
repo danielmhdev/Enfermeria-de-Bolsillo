@@ -44,7 +44,7 @@ import { contar } from "@/dominio/texto";
 import { colores } from "@/tema/colores";
 import { fuentes } from "@/tema/fuentes";
 
-// 0 minutos es «sin alerta»; A_UNA_HORA, una hora del reloj escrita a mano.
+// 0 minutos es "sin alerta"; A_UNA_HORA, una hora del reloj escrita a mano.
 const A_UNA_HORA = -1;
 const ALERTAS = [
   { minutos: 0, texto: "Sin alerta" },
@@ -56,7 +56,7 @@ const ALERTAS = [
   { minutos: A_UNA_HORA, texto: "A una hora…" },
 ];
 
-// «Prioridad alta · te aviso en 25 min», «Te aviso en 1 h» o null.
+// "Prioridad alta · te aviso en 25 min", "Te aviso en 1 h" o null.
 function detalle(tarea: Tarea, ahora: Date): string | null {
   const partes: string[] = [];
   if (tarea.prioridad === "alta") {
@@ -201,7 +201,7 @@ export default function PantallaTareas() {
     await recargar();
   }
 
-  // Deslizar una tarea y pulsar «Borrar» la borra (R06F01).
+  // Deslizar una tarea y pulsar "Borrar" la borra (R06F01).
   function borrar(tarea: Tarea) {
     Alert.alert("Borrar tarea", tarea.texto, [
       { text: "Cancelar", style: "cancel" },
@@ -433,7 +433,7 @@ export default function PantallaTareas() {
 
             {minutosAlerta === A_UNA_HORA && (
               <View style={styles.filaHora}>
-                {/* Este teclado numérico tiene tecla «Hecho» para cerrarlo. */}
+                {/* Este teclado numérico tiene tecla "Hecho" para cerrarlo. */}
                 <TextInput
                   style={styles.hora}
                   value={hora}

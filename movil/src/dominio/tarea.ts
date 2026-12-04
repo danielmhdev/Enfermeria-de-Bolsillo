@@ -23,7 +23,7 @@ export class Tarea {
     return this.horaAlerta !== null && this.horaAlerta > ahora;
   }
 
-  // Minutos que faltan para la alerta, redondeando hacia arriba (con 30 s, «1 min»).
+  // Minutos que faltan para la alerta, redondeando hacia arriba (con 30 s, "1 min").
   // null si no tiene alerta o ya ha pasado.
   minutosHastaAlerta(ahora: Date): number | null {
     if (this.horaAlerta === null || !this.alertaPendiente(ahora)) {
@@ -45,7 +45,7 @@ export function validarTexto(texto: string): string {
   return limpio;
 }
 
-// «25 min», «1 h 40 min» o «2 h».
+// "25 min", "1 h 40 min" o "2 h".
 export function formatearEspera(minutos: number): string {
   const horas = Math.floor(minutos / 60);
   const resto = minutos % 60;

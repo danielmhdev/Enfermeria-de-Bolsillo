@@ -51,7 +51,7 @@ export class RangoDosis {
   }
 
   // Máximo en 24 h, en mg, para ese peso; null si no hay máximo diario.
-  // Con dos máximos («30 mg o 0,5 mg/kg») vale el menor. Sin peso,
+  // Con dos máximos ("30 mg o 0,5 mg/kg") vale el menor. Sin peso,
   // el de mg/kg no se puede calcular y se usa solo el de mg.
   maxDiarioMg(pesoKg: number | null): number | null {
     const maximos: number[] = [];
@@ -70,7 +70,7 @@ export class RangoDosis {
     return maximos.length === 0 ? null : Math.min(...maximos);
   }
 
-  // Dosis × veces en 24 h por encima del máximo diario (R03F02T03).
+  // Dosis x veces en 24 h por encima del máximo diario (R03F02T03).
   // Sin máximo diario no hay nada con qué comparar.
   superaMaximoDiario(dosisMg: number, veces: number, pesoKg: number | null): boolean {
     const maximo = this.maxDiarioMg(pesoKg);
@@ -81,7 +81,7 @@ export class RangoDosis {
     return this.pesoMinKg !== null || this.pesoMaxKg !== null;
   }
 
-  // «33 a 50 kg», «53 kg o más», «más de 50 kg» o «hasta 50 kg»; null si no tiene límites.
+  // "33 a 50 kg", "53 kg o más", "más de 50 kg" o "hasta 50 kg"; null si no tiene límites.
   textoPeso(): string | null {
     if (this.pesoMinKg !== null && this.pesoMaxKg !== null) {
       const desde = this.pesoMinExcluido ? "más de " : "";
@@ -118,7 +118,7 @@ export class Farmaco {
     public readonly nombre: string,
     public readonly rangos: RangoDosis[]
   ) {
-    // Si un rango empieza en el peso en que termina otro («hasta 50 kg» y «más de 50 kg»),
+    // Si un rango empieza en el peso en que termina otro ("hasta 50 kg" y "más de 50 kg"),
     // ese peso es del rango de abajo, como dicen las fichas técnicas.
     for (const r of rangos) {
       r.pesoMinExcluido =

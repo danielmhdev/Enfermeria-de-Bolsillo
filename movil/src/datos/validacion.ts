@@ -19,7 +19,7 @@ const EsquemaRango = z
     intervaloH: positivoONull,
     maxDiario: positivoONull,
     // Segundo máximo diario en mg/kg, solo en rangos fijos (R03F02T03):
-    // «30 mg o 0,5 mg/kg», vale el menor. Si no aparece en el JSON, es null.
+    // "30 mg o 0,5 mg/kg", vale el menor. Si no aparece en el JSON, es null.
     maxDiarioPorKg: positivoONull.default(null),
     pesoMinKg: positivoONull,
     pesoMaxKg: positivoONull,

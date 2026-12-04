@@ -97,7 +97,7 @@ export default function PantallaCalculadora() {
     limpiarResultado();
 
     const a = aNumero(valor1);
-    // En el ritmo un campo de tiempo vacío cuenta como 0: «4 h» sin minutos o «45 min» sin horas.
+    // En el ritmo un campo de tiempo vacío cuenta como 0: "4 h" sin minutos o "45 min" sin horas.
     const b = calculo === "ritmo" && valor2.trim() === "" ? 0 : aNumero(valor2);
     const minutos = valor3.trim() === "" ? 0 : aNumero(valor3);
     if (Number.isNaN(a) || Number.isNaN(b) || Number.isNaN(minutos)) {
