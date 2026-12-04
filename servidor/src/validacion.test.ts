@@ -58,7 +58,6 @@ test("maxDiarioPorKg en un rango por kilo se rechaza", () => {
   assert.equal(resultado.success, false);
 });
 
-// Textos de relleno: no es contenido clínico.
 test("una guía con una respuesta que lleva a un nodo que no existe se rechaza", () => {
   const resultado = EsquemaGuia.safeParse({
     codigo: "prueba",

@@ -70,7 +70,6 @@ export default function PantallaCalculadora() {
   const [resultados, setResultados] = useState<Resultado[]>([]);
   const [error, setError] = useState("");
 
-  // Campos del cálculo elegido.
   const campos = CALCULOS.find((c) => c.tipo === calculo)!.campos;
 
   // Si cambia un dato, el resultado anterior ya no vale.
@@ -86,7 +85,6 @@ export default function PantallaCalculadora() {
     limpiarResultado();
   }
 
-  // Al cambiar de cálculo se vacían los campos.
   function elegirCalculo(tipo: TipoCalculo) {
     setCalculo(tipo);
     limpiar();
@@ -153,7 +151,6 @@ export default function PantallaCalculadora() {
   }
 
   return (
-    // En iOS sube el Pie por encima del teclado.
     <KeyboardAvoidingView
       style={styles.pantalla}
       behavior={Platform.OS === "ios" ? "padding" : undefined}

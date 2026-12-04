@@ -45,7 +45,6 @@ test("una respuesta sin versión se rechaza", () => {
 });
 
 describe("guías", () => {
-  // Textos de relleno: no es contenido clínico.
   const pregunta = {
     id: "p1",
     tipo: "pregunta",

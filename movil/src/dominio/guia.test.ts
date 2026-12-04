@@ -1,6 +1,5 @@
 import { Guia } from "./guia";
 
-// Textos de relleno: no es contenido clínico.
 const guia = new Guia("prueba", "Guía de prueba", {
   inicio: "p1",
   nodos: [

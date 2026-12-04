@@ -53,7 +53,6 @@ export function ComprobarDosis({ rango, rangos, pedirPeso, peso, alCambiarPeso }
       setError("Escribe un peso mayor que 0.");
       return;
     }
-    // Los rangos por kilo necesitan el peso.
     if (rango.tipo === "por_kg" && pesoKg === null) {
       setError("Escribe un peso mayor que 0.");
       return;
@@ -97,7 +96,6 @@ export function ComprobarDosis({ rango, rangos, pedirPeso, peso, alCambiarPeso }
           };
     }
 
-    // Solo avisa por encima del máximo.
     if (rango.superaMaximo(dosisMg, pesoKg)) {
       setComprobacion({
         correcta: false,

@@ -71,7 +71,6 @@ export class RangoDosis {
   }
 
   // Dosis x veces en 24 h por encima del máximo diario (R03F02T03).
-  // Sin máximo diario no hay nada con qué comparar.
   superaMaximoDiario(dosisMg: number, veces: number, pesoKg: number | null): boolean {
     const maximo = this.maxDiarioMg(pesoKg);
     return maximo !== null && dosisMg * veces > maximo;
@@ -130,8 +129,6 @@ export class Farmaco {
     return this.rangos.some((rango) => rango.via === via);
   }
 
-  // Si algún rango necesita el peso: es por kilo, tiene límites de peso
-  // o un máximo diario por kilo.
   dependeDelPeso(): boolean {
     return this.rangos.some(
       (r) => r.tipo === "por_kg" || r.tieneLimitesDePeso() || r.maxDiarioPorKg !== null

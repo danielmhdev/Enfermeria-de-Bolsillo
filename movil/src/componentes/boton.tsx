@@ -17,7 +17,6 @@ const COLOR_TEXTO = {
   secundario: colores.acento,
 };
 
-// Botón en píldora de 60 de alto.
 export function Boton({ texto, alPulsar, variante = "principal", icono }: Props) {
   const color = COLOR_TEXTO[variante];
   return (

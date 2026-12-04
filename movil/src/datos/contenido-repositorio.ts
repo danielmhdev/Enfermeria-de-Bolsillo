@@ -23,7 +23,6 @@ export class ContenidoRepositorio {
           farmaco.nombre,
           normalizar(farmaco.nombre)
         );
-        // Los rangos necesitan el id del fármaco como clave ajena.
         const farmacoId = resultado.lastInsertRowId;
 
         for (const rango of farmaco.rangos) {

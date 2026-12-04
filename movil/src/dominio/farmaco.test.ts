@@ -37,7 +37,6 @@ describe("RangoDosis", () => {
 });
 
 describe("máximo diario", () => {
-  // Rango de prueba con máximo diario.
   function conMaximo(tipo: TipoDosis, maxDiario: number | null): RangoDosis {
     return new RangoDosis(
       1, "IV", "Prueba", tipo, 1, 1000, 6, maxDiario, null, null, null, "Fuente", "https://ejemplo.es"
@@ -128,7 +127,7 @@ describe("límite de peso compartido", () => {
     expect(arriba.correspondeAPeso(51)).toBe(true);
   });
 
-  test("el rango de arriba se escribe «más de 50 kg»", () => {
+  test("el rango de arriba se escribe 'más de 50 kg'", () => {
     expect(arriba.textoPeso()).toBe("más de 50 kg");
   });
 });

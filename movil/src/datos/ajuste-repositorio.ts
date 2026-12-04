@@ -17,7 +17,6 @@ export class AjusteRepositorio {
     return fila === null ? null : fila.valor;
   }
 
-  // Si la clave ya existía, la sustituye.
   async guardar(clave: string, valor: string): Promise<void> {
     await this.db.runAsync(
       "INSERT OR REPLACE INTO ajuste (clave, valor) VALUES (?, ?)",

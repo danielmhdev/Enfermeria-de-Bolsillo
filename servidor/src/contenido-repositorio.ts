@@ -15,7 +15,6 @@ export class ContenidoRepositorio {
   // Misma forma que los ficheros JSON de la app.
   async contenido() {
     const farmacos = await db.query("SELECT id, nombre FROM farmaco ORDER BY id");
-    // AS renombra las columnas al nombre que llevan en el JSON.
     const rangos = await db.query(`
       SELECT farmaco_id, via, indicacion, tipo,
         dosis_min AS "dosisMin", dosis_max AS "dosisMax",
@@ -45,7 +44,6 @@ export class ContenidoRepositorio {
 
   // Sustituye todo el contenido y sube la versión (R09F03T01).
   async reemplazar(contenido: Contenido): Promise<number> {
-    // La transacción tiene que ir entera por la misma conexión.
     const cliente = await db.connect();
     try {
       await cliente.query("BEGIN");
@@ -65,7 +63,6 @@ export class ContenidoRepositorio {
         );
         for (const rango of farmaco.rangos) {
           rangoId++;
-          // Con los nombres de las columnas: no depende de su orden en la tabla.
           await cliente.query(
             `INSERT INTO rango_dosis (id, farmaco_id, via, indicacion, tipo, dosis_min, dosis_max,
                intervalo_h, max_diario, max_diario_por_kg, peso_min_kg, peso_max_kg, nota, fuente, fuente_url)

@@ -15,7 +15,6 @@ import { colores } from "@/tema/colores";
 import { fuentes } from "@/tema/fuentes";
 
 export default function PantallaEscala() {
-  // /escalas/news2 da codigo = "news2".
   const { codigo } = useLocalSearchParams<{ codigo: string }>();
   const db = useSQLiteContext();
 
@@ -27,7 +26,6 @@ export default function PantallaEscala() {
   useEffect(() => {
     new EscalaRepositorio(db).porCodigo(codigo).then((leida) => {
       setEscala(leida);
-      // Se empieza por la variante por defecto.
       setVariante(leida?.definicion.selector?.porDefecto ?? null);
     });
   }, [db, codigo]);
@@ -84,7 +82,7 @@ export default function PantallaEscala() {
       <ScrollView style={styles.flex} contentContainerStyle={styles.contenedor}>
         {selector !== null && (
           <Tarjeta>
-            <Texto variante="etiqueta">¿Qué escala de SpO₂?</Texto>
+            <Texto variante="etiqueta">¿Qué escala de SpO2?</Texto>
             <View style={styles.fila}>
               {selector.opciones.map((opcion) => (
                 <View key={opcion} style={styles.flex}>

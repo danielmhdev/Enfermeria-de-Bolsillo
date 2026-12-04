@@ -3,10 +3,7 @@ import { z } from "zod";
 
 // Esquemas de validación del contenido (R09F01T01).
 
-// No puede estar vacío.
 const texto = z.string().min(1);
-
-// Mayor que cero, o null si no se aplica.
 const positivoONull = z.number().positive().nullable();
 
 const EsquemaRango = z
@@ -27,7 +24,6 @@ const EsquemaRango = z
     fuente: texto,
     fuenteUrl: z.url(),
   })
-  // El mínimo no puede superar al máximo.
   .refine((rango) => rango.dosisMin <= rango.dosisMax, {
     message: "dosisMin no puede ser mayor que dosisMax",
   })
@@ -50,7 +46,6 @@ export const EsquemaEscala = z.object({
     avisoSiItemPuntua: z.number().nullable(),
     selector: z
       .object({ id: texto, opciones: z.array(texto), porDefecto: texto })
-      // La opción por defecto tiene que ser una de las opciones.
       .refine((selector) => selector.opciones.includes(selector.porDefecto), {
         message: "porDefecto no está entre las opciones del selector",
       })
@@ -76,7 +71,6 @@ export const EsquemaEscala = z.object({
       .array(
         z
           .object({ min: z.number(), max: z.number(), texto: texto })
-          // Cada tramo va de min a max.
           .refine((tramo) => tramo.min <= tramo.max, {
             message: "Un tramo tiene min mayor que max",
           })
@@ -114,7 +108,6 @@ export const EsquemaGuia = z.object({
       },
       { message: "El árbol enlaza con un nodo que no existe" }
     )
-    // Las preguntas tienen respuestas y las recomendaciones no.
     .refine(
       (arbol) =>
         arbol.nodos.every((nodo) =>
@@ -131,7 +124,6 @@ export const EsquemaContenido = z.object({
   guias: z.array(EsquemaGuia).min(1),
 });
 
-// Tipo de TypeScript que sale del esquema.
 export type Contenido = z.infer<typeof EsquemaContenido>;
 
 // Lo que devuelve /sync/contenido: el contenido más su versión (R07F02T01).

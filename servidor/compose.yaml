@@ -20,7 +20,6 @@ services:
   api:
     build: .
     environment:
-      # Dentro de Docker la base de datos se llama db, como el servicio.
       DATABASE_URL: postgres://enfermeria:enfermeria@db:5432/enfermeria
     ports:
       - "3000:3000"

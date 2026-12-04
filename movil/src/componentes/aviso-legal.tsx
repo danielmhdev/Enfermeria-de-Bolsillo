@@ -63,7 +63,6 @@ const styles = StyleSheet.create({
   flex: { flex: 1 },
   contenedor: { paddingHorizontal: 16, paddingBottom: 24, gap: 8 },
   cabecera: { paddingHorizontal: 8, marginBottom: 8, gap: 12 },
-  // Misma proporción que la imagen (892 x 461).
   logo: { height: 48, width: undefined, aspectRatio: 892 / 461, alignSelf: "flex-start" },
   punto: {
     flexDirection: "row",

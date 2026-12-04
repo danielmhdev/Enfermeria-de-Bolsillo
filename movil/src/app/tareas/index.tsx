@@ -53,10 +53,10 @@ const ALERTAS = [
   { minutos: 60, texto: "1 h" },
   { minutos: 120, texto: "2 h" },
   { minutos: 240, texto: "4 h" },
-  { minutos: A_UNA_HORA, texto: "A una hora…" },
+  { minutos: A_UNA_HORA, texto: "A una hora..." },
 ];
 
-// "Prioridad alta · te aviso en 25 min", "Te aviso en 1 h" o null.
+// Prioridad y tiempo hasta el aviso; null si no hay nada que mostrar.
 function detalle(tarea: Tarea, ahora: Date): string | null {
   const partes: string[] = [];
   if (tarea.prioridad === "alta") {
@@ -240,7 +240,6 @@ export default function PantallaTareas() {
   const ahora = new Date();
 
   return (
-    // En iOS sube el formulario por encima del teclado.
     <KeyboardAvoidingView
       style={styles.pantalla}
       behavior={Platform.OS === "ios" ? "padding" : undefined}
@@ -468,7 +467,7 @@ export default function PantallaTareas() {
                 style={[styles.entrada, styles.flex]}
                 value={texto}
                 onChangeText={setTexto}
-                placeholder="Escribe una tarea…"
+                placeholder="Escribe una tarea..."
                 placeholderTextColor={colores.textoSecundario}
                 maxLength={LONGITUD_MAXIMA}
                 accessibilityLabel={editando === null ? "Nueva tarea" : "Texto de la tarea"}
@@ -562,7 +561,6 @@ const styles = StyleSheet.create({
   },
   textoAlta: { color: colores.errorTexto },
   acciones: { flexDirection: "row", gap: 8, paddingLeft: 8 },
-  // Solo icono: 56 de ancho, por encima del mínimo de 48.
   accion: { width: 56, borderRadius: 26, alignItems: "center", justifyContent: "center" },
   accionEditar: { backgroundColor: colores.acento },
   accionBorrar: { backgroundColor: colores.errorBorde },

@@ -16,7 +16,6 @@ type Props = {
 
 // Píldora para volver, título y subtítulo.
 export function Cabecera({ titulo, subtitulo, volver = "Inicio", derecha }: Props) {
-  // Espacio de la isla dinámica y la barra de estado.
   const margenes = useSafeAreaInsets();
   return (
     <View style={[styles.cabecera, { paddingTop: margenes.top + 8 }]}>

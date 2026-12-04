@@ -18,7 +18,6 @@ export class Tarea {
     public readonly creadaEn: Date
   ) {}
 
-  // Tiene alerta y su hora aún no ha llegado.
   alertaPendiente(ahora: Date): boolean {
     return this.horaAlerta !== null && this.horaAlerta > ahora;
   }
@@ -45,7 +44,6 @@ export function validarTexto(texto: string): string {
   return limpio;
 }
 
-// "25 min", "1 h 40 min" o "2 h".
 export function formatearEspera(minutos: number): string {
   const horas = Math.floor(minutos / 60);
   const resto = minutos % 60;

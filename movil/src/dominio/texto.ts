@@ -1,12 +1,11 @@
 // Minúsculas y sin tildes. Cada letra sigue en su sitio: "Ó" pasa a "o".
 function sinTildes(texto: string): string {
   return texto
-    .normalize("NFD") // separa cada letra de su tilde: "á" pasa a "a" + "´"
-    .replace(/[\u0300-\u036f]/g, "") // borra las tildes sueltas
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase();
 }
 
-// "1 ítem", "3 ítems": el número con la palabra en singular o en plural.
 export function contar(n: number, singular: string, plural: string): string {
   return `${n} ${n === 1 ? singular : plural}`;
 }

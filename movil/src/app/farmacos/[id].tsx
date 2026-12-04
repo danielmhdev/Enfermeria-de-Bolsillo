@@ -27,21 +27,20 @@ function unidad(rango: RangoDosis): string {
   return rango.tipo === "por_kg" ? "mg/kg" : "mg";
 }
 
-// "400-1000 mg", "1-1,5 mg/kg" o "10 mg" si el mínimo y el máximo son iguales.
+// Si el mínimo y el máximo son iguales, se escribe solo uno.
 function textoDosis(rango: RangoDosis): string {
   if (rango.dosisMin === rango.dosisMax) {
     return `${formatear(rango.dosisMin)} ${unidad(rango)}`;
   }
-  return `${formatear(rango.dosisMin)}–${formatear(rango.dosisMax)} ${unidad(rango)}`;
+  return `${formatear(rango.dosisMin)}-${formatear(rango.dosisMax)} ${unidad(rango)}`;
 }
 
-// "Cada 4 h · máximo 4000 mg al día"; null si el rango no tiene ninguno de los dos.
+// Intervalo y máximo diario; null si el rango no tiene ninguno de los dos.
 function textoPauta(rango: RangoDosis): string | null {
   const partes: string[] = [];
   if (rango.intervaloH !== null) {
     partes.push(`cada ${formatear(rango.intervaloH)} h`);
   }
-  // "máximo 30 mg o 0,5 mg/kg al día (el menor)".
   const maximos: string[] = [];
   if (rango.maxDiario !== null) {
     maximos.push(`${formatear(rango.maxDiario)} ${unidad(rango)}`);
@@ -59,13 +58,11 @@ function textoPauta(rango: RangoDosis): string | null {
   return texto.charAt(0).toUpperCase() + texto.slice(1);
 }
 
-// "IV · 50 kg o más", o solo "IV" si el rango no tiene límites de peso.
 function etiqueta(rango: RangoDosis): string {
   const peso = rango.textoPeso();
   return peso === null ? rango.via : `${rango.via} · ${peso}`;
 }
 
-// "Vale para 45 kg." o "No vale para 45 kg.", cada uno con su icono.
 function AvisoPeso({ rango, pesoKg }: { rango: RangoDosis; pesoKg: number }) {
   const vale = rango.correspondeAPeso(pesoKg);
   return (
@@ -83,7 +80,6 @@ function AvisoPeso({ rango, pesoKg }: { rango: RangoDosis; pesoKg: number }) {
 }
 
 export default function PantallaFarmaco() {
-  // /farmacos/3 da id = "3".
   const { id } = useLocalSearchParams<{ id: string }>();
   const db = useSQLiteContext();
   const margenInferior = useMargenInferior();
@@ -109,11 +105,9 @@ export default function PantallaFarmaco() {
   const pesoValido = !Number.isNaN(pesoKg) && pesoKg > 0;
   // Solo hay aviso de peso si se ha escrito uno y el rango tiene límites.
   const avisar = (r: RangoDosis) => pesoValido && r.tieneLimitesDePeso();
-  // El peso se pide si algún rango lo necesita.
   const pedirPeso = farmaco.dependeDelPeso();
 
   return (
-    // En iOS sube el contenido por encima del teclado.
     <KeyboardAvoidingView
       style={styles.pantalla}
       behavior={Platform.OS === "ios" ? "padding" : undefined}

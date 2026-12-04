@@ -154,7 +154,6 @@ const styles = StyleSheet.create({
   pantalla: { flex: 1, backgroundColor: colores.blanco },
   contenedor: { flexGrow: 1, paddingHorizontal: 16, gap: 10 },
   cabecera: { paddingHorizontal: 8, marginBottom: 40, gap: 4 },
-  // Misma proporción que la imagen (892 x 461).
   logo: {
     height: 48,
     width: undefined,

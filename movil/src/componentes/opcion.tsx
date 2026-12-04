@@ -8,11 +8,11 @@ type Props = {
   detalle?: string;
   seleccionada: boolean;
   alPulsar: () => void;
-  // Más pequeña, para zonas con poco sitio. Sigue midiendo 48 de alto.
+  // Más pequeña, para zonas con poco sitio.
   compacta?: boolean;
 };
 
-// La elegida lleva el fondo menta del logo, borde azul y un icono de marca: no depende solo del color.
+// La elegida lleva también un icono: no depende solo del color.
 export function Opcion({ texto, detalle, seleccionada, alPulsar, compacta = false }: Props) {
   return (
     <Pressable

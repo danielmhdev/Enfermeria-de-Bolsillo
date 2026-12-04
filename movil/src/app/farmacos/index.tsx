@@ -22,8 +22,7 @@ const NOMBRES_VIA: Record<Via, string> = {
   IM: "intramuscular",
 };
 
-// "Intravenosa · 2 rangos según peso": vías sin repetir, número de rangos
-// y si alguno depende del peso.
+// Subtítulo de la lista: vías, número de rangos y si dependen del peso.
 function resumen(farmaco: Farmaco): string {
   const vias = [...new Set(farmaco.rangos.map((rango) => rango.via))]
     .map((via) => NOMBRES_VIA[via])
@@ -173,7 +172,7 @@ export default function PantallaFarmacos() {
         }
         ListFooterComponent={
           <Texto variante="nota" style={styles.margen}>
-            Busca por principio activo o por la marca que va entre paréntesis, como «Nolotil». Da
+            Busca por principio activo o por la marca que va entre paréntesis, como Nolotil. Da
             igual escribir con o sin tildes.
           </Texto>
         }
